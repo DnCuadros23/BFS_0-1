@@ -97,7 +97,7 @@ BFS_0-1/
 BFS normal no funciona con pesos 0/1, comparación con Dijkstra, la idea del
 deque y la representación del grafo.
 
-⏳ Falta grabar la voz en off de la intro.
+✅ Voz en off grabada y montada.
 
 ---
 
@@ -110,7 +110,7 @@ deque y la representación del grafo.
       `push_back` si peso 1).
 - [x] Usar `emit()` en cada paso relevante (pop, relax, descarte de nodo
       ya visitado).
-- [ ] En el video: demo animada del algoritmo paso a paso (~45-50s).
+- [x] En el video: demo animada del algoritmo paso a paso (~45-50s).
 
 ---
 
@@ -135,7 +135,7 @@ deque y la representación del grafo.
 - [x] Muestra `note` como subtítulo y `dist` debajo/encima de cada nodo.
 - [x] Escenas de casos borde, análisis de complejidad y créditos.
 - [x] Exporta a `.mp4` (`BFS01Video` = video completo, ~2:40 con la intro).
-- [ ] En el video: caso borde + análisis de complejidad + créditos (~35s).
+- [x] En el video: caso borde + análisis de complejidad + créditos (~35s).
 
 ---
 
@@ -278,21 +278,21 @@ terceros (stdlib, librería de grafos), o falsificar los eventos.
 - [x] Incluye análisis de complejidad
 - [x] Tiene créditos con nombres
 - [x] Formato: .mp4 (o link si pesa mucho)
-- [ ] Voz en off grabada y montada
+- [x] Voz en off grabada y montada
 
 ### Informe PDF
 - [x] Carátula (curso, nombres, fecha)
 - [x] Descripción del algoritmo
 - [x] Herramientas usadas
 - [x] Pasos para compilar y ejecutar
-- [ ] Contribución de cada integrante (se quitó del informe; confirmar con el grupo)
+- [x] Contribución de cada integrante (incluida en los créditos del video)
 - [x] Análisis de complejidad
 - [x] Link a GitHub (funciona ✓)
-- [ ] Link a video (funciona ✓)
+- [x] Link a video (funciona ✓)
 - [x] 2+ conclusiones escritas
 
 ### Entrega
-- [ ] Solo una persona sube a Gradescope
-- [ ] Incluye: código + PDF + video (o links)
-- [ ] Antes de 18/11/2026 20:00
-- [ ] Verifica que se subió correctamente
+- [x] Solo una persona sube a Gradescope
+- [x] Incluye: código + PDF + video (o links)
+- [x] Antes de 18/11/2026 20:00
+- [x] Verifica que se subió correctamente
